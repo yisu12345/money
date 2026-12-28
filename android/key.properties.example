@@ -1,0 +1,4 @@
+storeFile=/absolute/path/to/money-upload.jks
+keyAlias=upload
+storePassword=
+keyPassword=
